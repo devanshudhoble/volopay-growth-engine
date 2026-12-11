@@ -4,7 +4,7 @@
 
 **Author:** Devanshu · **Assignment:** Volopay Growth Intern · **Date:** December 2026
 
-🔗 **Live App:** [volopay-growth-engine.streamlit.app](https://volopay-growth-engine.streamlit.app) *(deploy after cloning)*
+🔗 **Live App:** https://volopay-growth-engine-bpxd66afb9zrcxznkcc2wz.streamlit.app/
 
 ---
 
